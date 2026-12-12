@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "coinbase_reward": 25000000000,
+      "difficulty_bits": 4,
+      "header_hash": "f06e94be1a0c3f882b291cf8b7ae7a65b4fee8f88b54b7b3aac993f244c6f93e",
+      "height": 1,
+      "issuance": 25000000000,
+      "merkle_root": "38e0ae7a808dbee6a2963a8aa706bbf44e015a8e0b57524f5befde8a53ae1d9c",
+      "nonce": 972,
+      "previous_hash": "fa60b3d125a8bdbc52341547d17abe81d5c84442bbd152233eade84dc1757aa0",
+      "state_root": "b22a8c832805cc973621ee303b9edf095b8aeb58dc87856acc46610d25d09db5",
+      "timestamp": 600,
+      "txids": [
+        "6ffb18e9f799bb8dcbffbfd84b7ac966607ab59a2cfa569128f436e7c0aa4dd2"
+      ]
+    },
+    {
+      "coinbase_reward": 25000000000,
+      "difficulty_bits": 4,
+      "header_hash": "f07bf8e77f7cfd08669d690ca9d506074fce37af3dea37e088478cf65275edfe",
+      "height": 2,
+      "issuance": 50000000000,
+      "merkle_root": "3786e91577eac47b0b93a38342f0590eba07f36da429a8126edf30f729589131",
+      "nonce": 326,
+      "previous_hash": "f06e94be1a0c3f882b291cf8b7ae7a65b4fee8f88b54b7b3aac993f244c6f93e",
+      "state_root": "8a4d5d0c6fb0900fb14e9b80c2bb1c0255db370284796a99c23e674241b52f67",
+      "timestamp": 1200,
+      "txids": [
+        "8a0190416e2f7a3aff73be52ba1b90142dc86a42c9a2c1353b0087a135b510d6"
+      ]
+    },
+    {
+      "coinbase_reward": 25000000000,
+      "difficulty_bits": 4,
+      "header_hash": "f06ac7cca6c49e8ce9d4b71ca6d379a3b790bd64c6ffbf4e5fd0769bb367d831",
+      "height": 3,
+      "issuance": 75000000000,
+      "merkle_root": "d7e8999546e718d7f7ad3fe9f440631428e61a67f6dddcb8bede426bdbe7afea",
+      "nonce": 82,
+      "previous_hash": "f07bf8e77f7cfd08669d690ca9d506074fce37af3dea37e088478cf65275edfe",
+      "state_root": "beb17e0417be986dd5f51b6f3511533a6c2e50ae82227c0df713357b4019c579",
+      "timestamp": 1800,
+      "txids": [
+        "37a29d2000444596dba6289200e9f561538bc9fca5e81fb69505190f923ef95a"
+      ]
+    },
+    {
+      "coinbase_reward": 25000000000,
+      "difficulty_bits": 4,
+      "header_hash": "f03c2049582ccded54c698fb98f649b2843d82d18bb7b5cfe61733bcc760bc1b",
+      "height": 4,
+      "issuance": 100000000000,
+      "merkle_root": "cfa284ba118ff03dd1654adef986cdd3325745cf2ca10a8e4881a712f2865042",
+      "nonce": 60,
+      "previous_hash": "f06ac7cca6c49e8ce9d4b71ca6d379a3b790bd64c6ffbf4e5fd0769bb367d831",
+      "state_root": "d72736a26aa604d9ab469beae9d0c0dc8e3970873e791a662bd854d94bb1930b",
+      "timestamp": 2400,
+      "txids": [
+        "6d77129cc2a7376e725fa079c4187b4120406680206fa05e15cbef33b6685d1d"
+      ]
+    },
+    {
+      "coinbase_reward": 25000000000,
+      "difficulty_bits": 4,
+      "header_hash": "f09a9d9ca52ce8ef6ad3f977564b38f935126b7692eb9aacab8760a0143f21f4",
+      "height": 5,
+      "issuance": 125000000000,
+      "merkle_root": "79e6ec30e2a950443d1fa75bc3b4933e838ffac658cf02f74d3284a9d09c4e34",
+      "nonce": 1728,
+      "previous_hash": "f03c2049582ccded54c698fb98f649b2843d82d18bb7b5cfe61733bcc760bc1b",
+      "state_root": "2545874a91463c875a13fc01c087968bdf2aba60b70292bb5ad67706fc3f7d27",
+      "timestamp": 3000,
+      "txids": [
+        "7137dbb30ed1da3eca36702630632695eb555c9c8647bb6bf4c019802514e00d"
+      ]
+    }
+  ],
+  "chain_id": "axiomcash-mainnet-prototype-v1",
+  "genesis": {
+    "bits4": {
+      "difficulty_bits": 4,
+      "hash": "fa60b3d125a8bdbc52341547d17abe81d5c84442bbd152233eade84dc1757aa0",
+      "state_root": "82c59e1a16bafc250041235698d37fe830fcaecd7bbb1462c2b8f07df898b3cd"
+    },
+    "bits6": {
+      "difficulty_bits": 6,
+      "hash": "4f78a23a135d4939e9341700bef113956948107faad428c2cfe9ecce5ba37a91",
+      "state_root": "82c59e1a16bafc250041235698d37fe830fcaecd7bbb1462c2b8f07df898b3cd"
+    }
+  },
+  "issuance": 125000000000,
+  "kind": "axiomcash.consensus.vectors.v2",
+  "miner_address": "axc1pq023cb255d0351af468c7fbad647eb1fa57e86e73f464cf1b46",
+  "tip_hash": "f09a9d9ca52ce8ef6ad3f977564b38f935126b7692eb9aacab8760a0143f21f4",
+  "tip_state_root": "2545874a91463c875a13fc01c087968bdf2aba60b70292bb5ad67706fc3f7d27"
+}

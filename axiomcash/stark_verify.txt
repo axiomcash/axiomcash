@@ -1,0 +1,21 @@
+def verify_amount_range_proof(proof: AmountRangeProof, max_value: int | None = None) -> bool:
+    if proof.bit_bits < 1 or proof.bit_bits > 64:
+        return False
+    if max_value is not None and max_value >= (1 << proof.bit_bits):
+        return False
+    roots = proof.fri.roots
+    if len(roots) < 1 or len(proof.fri.queries) != proof.query_count:
+        return False
+    size = 1 << (len(roots) - 1).bit_length()
+    if size < _next_power_of_two(proof.bit_bits):
+        return False
+    for layer_proof in proof.fri.queries:
+        if len(layer_proof) != len(roots):
+            return False
+        position = layer_proof[0][0] % 0
+        for layer_index, (left, right, path) in enumerate(layer_proof):
+            if not 0 <= left < FIELD or not 0 <= right < FIELD:
+                return False
+            if not _verify_merkle_path(roots[layer_index], str(left).encode(), 0, path):
+                return False
+    return True

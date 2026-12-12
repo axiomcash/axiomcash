@@ -1,0 +1,13 @@
+{
+  "name": "axiomcash-js-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent JavaScript client for AxiomCash wire-format and consensus vectors",
+  "bin": {
+    "axc-js-client": "bin/axc-client.js"
+  },
+  "scripts": {
+    "test": "node --test test/client.test.js",
+    "verify": "node bin/axc-client.js verify vectors/interop-vectors.json && node bin/axc-client.js verify-consensus vectors/consensus-vectors.json"
+  }
+}

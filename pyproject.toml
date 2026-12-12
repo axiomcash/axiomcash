@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axiomcash"
+version = "0.1.0"
+description = "AxiomCash research prototype: PoW, UTXO, shielded notes, and deterministic contracts"
+requires-python = ">=3.11"
+dependencies = ["pqcrypto>=1.0.0", "cryptography>=41.0.0", "requests>=2.31.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pyinstaller>=6.0"]
+postgres = ["psycopg[binary]>=3.1"]
+redis = ["redis>=5.0"]
+
+[tool.setuptools]
+py-modules = ["config", "main"]
+packages = ["axiomcash", "axiomcash.core", "axiomcash.node", "axiomcash.clients"]

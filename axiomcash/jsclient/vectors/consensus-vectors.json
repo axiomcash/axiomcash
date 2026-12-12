@@ -1,0 +1,28 @@
+{
+  "genesis_hash": "fa60b3d125a8bdbc52341547d17abe81d5c84442bbd152233eade84dc1757aa0",
+  "genesis_state_root": "82c59e1a16bafc250041235698d37fe830fcaecd7bbb1462c2b8f07df898b3cd",
+  "kind": "axiomcash.consensus.vectors.v1",
+  "vectors": [
+    {
+      "height": "0",
+      "issuance": "0",
+      "name": "genesis-only",
+      "tip_hash": "fa60b3d125a8bdbc52341547d17abe81d5c84442bbd152233eade84dc1757aa0",
+      "tip_state_root": "82c59e1a16bafc250041235698d37fe830fcaecd7bbb1462c2b8f07df898b3cd"
+    },
+    {
+      "height": "2",
+      "issuance": "50000000000",
+      "name": "two-blocks",
+      "tip_hash": "f0f7cb63760164a6ed7b6cf4ecc454e1e2e96b7015d3960466e6d30af9217b20",
+      "tip_state_root": "d7a9a057d2f136471db29c9d5514d042a9429a12753d8aaa48352ea4c91e1a26"
+    },
+    {
+      "height": "5",
+      "issuance": "125000000000",
+      "name": "five-blocks",
+      "tip_hash": "fc044268b1d0061c12298a35a959c5bf03e59b6ce24b8684247bfc72e4cde347",
+      "tip_state_root": "fa87b559000ffff923ab0e0d1a73970c4af438c8acc4b69be5e9d12668b10e8e"
+    }
+  ]
+}
