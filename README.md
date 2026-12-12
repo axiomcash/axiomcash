@@ -1,8 +1,12 @@
 # AxiomCash (AXC)
 
+语言 / Language: 简体中文 | [English](README_EN.md) | [繁體中文](README_ZH_TW.md) | [日本語](README_JA.md) | [한국어](README_KO.md)
+
 AxiomCash 是一份区块链设计规格与可运行核心原型。目标是研究如何把 BTC 的 PoW 发行、ETH 的智能合约、ZEC 的零知识隐私，以及后量子密码学组合到一条链上。
 
 > 当前仓库是研究和原型实现，不是可投入生产的主网客户端。
+
+官方仓库：<https://github.com/axiomcash/axiomcash>
 
 ## 内容
 
@@ -198,11 +202,11 @@ curl http://127.0.0.1:8000/api/address/axc1pq...
 
 现已提供可运行的服务入口：
 
-`ash
+```bash
 python -m axiomcash.cli rpc-server --db testnet-node.sqlite3 --address axc1pqYOUR_ADDRESS --host 127.0.0.1 --port 18332 --token change-me
 python -m axiomcash.cli stratum-server --db testnet-node.sqlite3 --address axc1pqPOOL_ADDRESS --host 0.0.0.0 --port 3333 --password miner-password
 python -m axiomcash.cli p2p-server --db testnet-node.sqlite3 --host 0.0.0.0 --port 9333 --testnet
-`
+```
 
 JSON-RPC 支持 getblocktemplate、submitblock、sendrawtransaction 等方法；Stratum 服务基于 CoreClient 模板提供挖矿任务；账务层提供 PostgreSQL/Redis 适配器与 hot/cold payout 流程。公网 testnet 部署步骤见 TESTNET_DEPLOYMENT.md。
 
